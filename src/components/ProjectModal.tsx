@@ -83,7 +83,7 @@ export default function ProjectModal({
             <div className="flex-1 p-8 md:p-12 lg:p-16 overflow-y-auto custom-scrollbar bg-gradient-to-b from-zinc-900 to-black">
               <div className="max-w-xl mx-auto md:mx-0">
                 <div className="mb-10">
-                  <motion.span 
+                  <motion.span
                     initial={{ opacity: 0, x: -10 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.2 }}
@@ -91,7 +91,7 @@ export default function ProjectModal({
                   >
                     {category}
                   </motion.span>
-                  <motion.h2 
+                  <motion.h2
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.3 }}
@@ -102,7 +102,7 @@ export default function ProjectModal({
                   <div className="w-12 h-1 bg-theme-accent mt-6 rounded-full" />
                 </div>
 
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.4 }}
@@ -128,7 +128,7 @@ export default function ProjectModal({
                   })}
                 </motion.div>
 
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.5 }}
@@ -141,7 +141,7 @@ export default function ProjectModal({
                         <div className="w-8 h-8 rounded-lg bg-blue-500/20 flex items-center justify-center border border-blue-500/30">
                           <span className="font-black text-[10px] text-blue-400">Ps</span>
                         </div>
-                        <span className="text-sm font-bold tracking-tight">Photoshop CC</span>
+                        <span className="text-sm font-bold tracking-tight">Photoshop 2025</span>
                       </div>
                     </div>
                     <div>
