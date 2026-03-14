@@ -64,7 +64,7 @@ export default function Contact() {
               {t.contact.description || "Looking for someone to handle complex photo manipulation? Need visually striking composition? Let's talk about your next big idea."}
             </p>
 
-            <a href="mailto:contato@thiagostark.com" className="btn-gradient-pink shadow-[0_0_30px_rgba(255,255,255,0.4)] hover:shadow-[0_0_50px_rgba(255,255,255,0.6)] text-lg px-8 py-4">
+            <a href="https://wa.me/5555119783065?text=Ol%C3%A1!%20Tudo%20bom%3F%20Gostaria%20de%20fazer%20um%20or%C3%A7amento%20para%20design" className="btn-gradient-pink shadow-[0_0_30px_rgba(255,255,255,0.4)] hover:shadow-[0_0_50px_rgba(255,255,255,0.6)] text-lg px-8 py-4">
               {locale === "en" ? "Let's Get Started" : "Vamos Começar"}
             </a>
 
