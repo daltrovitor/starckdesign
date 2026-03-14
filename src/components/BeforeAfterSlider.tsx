@@ -80,7 +80,7 @@ export default function BeforeAfterSlider({
     >
       {/* After image (bottom layer) */}
       <div className="ba-after">
-        <img src={afterSrc} alt={afterLabel} loading="lazy" draggable={false} />
+        <img src={afterSrc} alt={afterLabel} loading="lazy" draggable={false} className="object-contain w-full h-full" />
       </div>
 
       {/* Before image (top layer, clipped) */}
@@ -88,7 +88,7 @@ export default function BeforeAfterSlider({
         className="ba-before"
         style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}
       >
-        <img src={beforeSrc} alt={beforeLabel} loading="lazy" draggable={false} />
+        <img src={beforeSrc} alt={beforeLabel} loading="lazy" draggable={false} className="object-contain w-full h-full" />
       </div>
 
       {/* Divider line */}

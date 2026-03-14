@@ -21,6 +21,14 @@ export const translations = {
     portfolio: {
       title: "Portfolio",
       dragHint: "Drag to compare",
+      viewProject: "View Project",
+      modal: {
+        software: "Software",
+        type: "Type",
+        digitalManipulation: "Digital Manipulation",
+        dragHint: "Drag to compare",
+        titles: ["Overview", "Concept", "Process", "Result", "Techniques"]
+      },
       items: {
         chocofy: {
           title: "Chocofy — Chocolate Experience",
@@ -61,6 +69,8 @@ export const translations = {
         "If you need image manipulation, photo restoration or professional editing, get in touch.",
       whatsapp: "WhatsApp",
       phone: "+55 11 97830-6582",
+      email: "Email",
+      emailAddress: "thiagostark51@gmail.com",
     },
     footer: {
       rights: "All rights reserved.",
@@ -86,6 +96,14 @@ export const translations = {
     portfolio: {
       title: "Portfólio",
       dragHint: "Arraste para comparar",
+      viewProject: "Ver Projeto",
+      modal: {
+        software: "Software",
+        type: "Tipo",
+        digitalManipulation: "Manipulação Digital",
+        dragHint: "Arraste para comparar",
+        titles: ["Overview", "Concept", "Process", "Result", "Técnicas Utilizadas", "Visão Geral", "Conceito", "Processo", "Resultado"]
+      },
       items: {
         chocofy: {
           title: "Chocofy — Chocolate Experience",
@@ -126,6 +144,8 @@ export const translations = {
         "Se você precisa de manipulação de imagens, restauração fotográfica ou edição profissional, entre em contato.",
       whatsapp: "WhatsApp",
       phone: "+55 11 97830-6582",
+      email: "Email",
+      emailAddress: "thiagostark51@gmail.com",
     },
     footer: {
       rights: "Todos os direitos reservados.",
