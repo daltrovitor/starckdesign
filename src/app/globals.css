@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-theme-bg: #0a0a0a;
+  --color-theme-surface: #0a0c14;
+  --color-theme-card: #101420;
+  --color-theme-text: #f0f2f8;
+  --color-theme-muted: #8b92a5;
+  --color-theme-accent: #e2c97e;
+  --color-theme-secondary: #ffffff;
+  --color-theme-border: #2a2a2a;
+
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Poppins", sans-serif;
+}
+
+@layer base {
+  html, body {
+    @apply text-theme-text font-sans scroll-smooth;
+    background-color: #030409 !important;
+    background-image: url('/marble-bg.png') !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+    background-blend-mode: soft-light !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold tracking-tight;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background-color: #0a0a0a;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-theme-border rounded-full hover:bg-theme-accent transition-colors;
+  }
+}
+
+@layer components {
+  .nav-btn {
+    @apply px-4 py-2 rounded-full font-medium text-xs sm:text-sm transition-all duration-300;
+  }
+  
+  .btn-gradient {
+    @apply px-6 py-3 rounded-full font-display font-medium text-black shadow-[0_0_20px_rgba(226,201,126,0.3)] hover:shadow-[0_0_30px_rgba(226,201,126,0.5)] hover:scale-105 transition-all duration-300;
+    background: linear-gradient(135deg, #f5e3a9, #d4af37, #aa8529);
+  }
+
+  .btn-gradient-pink {
+    @apply px-5 py-2 rounded-full font-display font-medium text-black shadow-[0_0_15px_rgba(255,255,255,0.3)] hover:shadow-[0_0_25px_rgba(255,255,255,0.5)] transition-all duration-300;
+    background: linear-gradient(135deg, #ffffff, #dcdcdc);
+  }
+
+  .btn-white {
+    @apply px-6 py-3 rounded-full font-display font-medium bg-transparent border border-theme-accent text-theme-accent hover:bg-theme-accent hover:text-black hover:scale-105 transition-all duration-300;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #f5e3a9, #d4af37, #aa8529);
+  }
+
+  .section-padding {
+    @apply py-24 md:py-32 px-6;
+  }
+
+  .glass-card {
+    @apply bg-[#0f0f0f]/70 backdrop-blur-xl border border-theme-accent/20 rounded-3xl p-8 hover:bg-[#151515]/90 hover:border-theme-accent/50 transition-colors duration-500;
+  }
+
+  /* Before & After Slider styles that were missing! */
+  .ba-slider {
+    @apply relative w-full h-full overflow-hidden rounded-xl bg-black cursor-ew-resize;
+  }
+  .ba-before, .ba-after {
+    @apply absolute inset-0 w-full h-full;
+  }
+  .ba-before img, .ba-after img {
+    @apply absolute inset-0 w-full h-full object-cover pointer-events-none;
+  }
+  .ba-divider {
+    @apply absolute top-0 bottom-0 w-[1.5px] bg-[#e2c97e] z-10 pointer-events-none;
+    box-shadow: 0 0 10px rgba(226, 201, 126, 0.5);
+  }
+  .ba-handle {
+    @apply absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-[#111] border border-[#e2c97e] text-[#e2c97e] flex items-center justify-center z-20 pointer-events-none shadow-lg backdrop-blur-md;
+  }
+  .ba-label {
+    @apply absolute bottom-4 px-3 py-1 bg-black/60 backdrop-blur border border-white/10 rounded text-[10px] sm:text-xs font-medium tracking-widest uppercase text-white z-20 pointer-events-none;
+  }
+  .ba-label.left { @apply left-4; }
+  .ba-label.right { @apply right-4; }
+}

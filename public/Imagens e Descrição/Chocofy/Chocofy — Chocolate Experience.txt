@@ -1,0 +1,64 @@
+Chocofy — Chocolate Experience
+
+Photo Manipulation / Advertising Concept
+
+Overview
+
+Este projeto explora a criação de uma peça publicitária para a marca Chocofy, transformando uma composição inicial de elementos visuais em um anúncio com identidade de marca e narrativa sensorial.
+
+A proposta foi desenvolver uma imagem que transmitisse intensidade de sabor e desejo através de manipulação fotográfica, composição dinâmica e integração de elementos gráficos.
+
+Concept
+
+A ideia central da composição é representar o chocolate como uma experiência envolvente e marcante.
+
+A barra de chocolate atravessa visualmente a cena enquanto o splash de chocolate cria movimento e energia, reforçando a ideia de intensidade e prazer.
+
+A rasgadura no papel funciona como elemento gráfico que revela o produto, criando contraste entre textura, cor e profundidade.
+
+Process
+
+O projeto começou com a construção da base visual utilizando recortes e elementos separados, definindo o posicionamento da barra de chocolate, o splash e os elementos de fundo.
+
+Nessa etapa foram estabelecidos:
+
+composição principal
+
+direção de movimento do splash
+
+contraste entre as texturas
+
+espaço visual para a identidade da marca
+
+Na fase seguinte foram integrados os elementos de branding, incluindo a embalagem do produto, tipografia e mensagens publicitárias.
+
+Também foram aplicados ajustes de cor, profundidade e iluminação para criar uma estética mais publicitária e equilibrada.
+
+Result
+
+O resultado final apresenta uma peça visual mais completa e alinhada à comunicação de marca.
+
+A embalagem da Chocofy passa a ocupar papel central na composição, enquanto os elementos gráficos e o splash de chocolate reforçam o apelo sensorial do produto.
+
+A integração de tipografia e mensagem publicitária transforma a imagem em um anúncio visual que comunica sabor, intensidade e identidade da marca.
+
+Técnicas Utilizadas
+
+Recorte avançado e mascaramento de elementos
+
+Manipulação fotográfica publicitária
+
+Composição digital multicamadas
+
+Integração de embalagem e identidade visual
+
+Simulação de splash de chocolate
+
+Harmonização de cores e texturas
+
+Direção de movimento na composição
+
+Integração tipográfica
+
+Ferramenta:
+Photoshop

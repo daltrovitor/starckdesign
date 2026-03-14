@@ -1,0 +1,52 @@
+Vision from Space
+
+Photo Manipulation / Cinematic Concept Art
+
+Overview
+
+Este projeto explora a criação de uma cena de contemplação espacial, transformando uma composição inicial de elementos isolados em uma imagem cinematográfica imersiva. A proposta foi desenvolver uma narrativa visual que transmitisse a sensação de descoberta e a dimensão do universo vista a partir da perspectiva humana.
+
+A composição combina manipulação fotográfica, ambientação espacial e tratamento de cor para criar uma cena inspirada na estética de filmes de ficção científica.
+
+Concept
+
+A narrativa visual apresenta um astronauta observando o planeta Terra através da janela de uma nave espacial. A cena simboliza o momento de silêncio e admiração diante da imensidão do cosmos.
+
+A presença humana em primeiro plano contrasta com a escala infinita do universo, reforçando temas como exploração, curiosidade e descoberta.
+
+Process
+
+O projeto começou com a construção da base da composição a partir de recortes e elementos visuais separados. Essa etapa permitiu definir a estrutura da cena, incluindo o enquadramento da janela da nave, o posicionamento do astronauta e o horizonte da Terra.
+
+A partir dessa base, foram realizados ajustes de integração visual, iluminação e atmosfera para unificar os elementos e criar profundidade na imagem.
+
+Também foram aplicados tratamentos de cor e contraste para reforçar a sensação de ambiente espacial e aproximar a estética da composição de um frame cinematográfico.
+
+Result
+
+O resultado final apresenta uma cena contemplativa onde o astronauta observa o planeta Terra iluminado ao fundo, envolto por um céu estrelado e nebulosas distantes.
+
+A iluminação fria e o contraste suave reforçam a atmosfera silenciosa do espaço, enquanto o enquadramento direciona o olhar do espectador para a imensidão do universo.
+
+A imagem final transmite uma sensação de escala, descoberta e contemplação, aproximando-se da linguagem visual utilizada em produções cinematográficas de ficção científica.
+
+Técnicas Utilizadas
+
+Recorte avançado e mascaramento de elementos
+
+Composição digital multicamadas
+
+Integração de assets espaciais (Terra, estrelas e nebulosas)
+
+Correção e harmonização de iluminação
+
+Simulação de profundidade atmosférica
+
+Color grading cinematográfico
+
+Controle de contraste e atmosfera visual
+
+Direção de olhar e composição narrativa
+
+Ferramentas:
+Photoshop

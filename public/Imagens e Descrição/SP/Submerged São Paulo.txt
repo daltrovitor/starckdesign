@@ -1,0 +1,56 @@
+Submerged São Paulo
+
+Photo Manipulation / Surreal Cinematic Concept
+
+Overview
+
+Este projeto explora a criação de uma narrativa visual surreal ao transformar uma cena urbana comum em um ambiente submerso. A proposta foi reinterpretar o espaço da cidade como se estivesse sob o oceano, criando um contraste inesperado entre arquitetura urbana e vida marinha.
+
+Através de manipulação fotográfica e ambientação cinematográfica, a composição evolui de uma montagem conceitual inicial para uma cena atmosférica e imersiva.
+
+Concept
+
+A ideia central da imagem é imaginar um cenário onde a cidade se encontra submersa, permitindo que a vida marinha ocupe o espaço urbano.
+
+Baleias, peixes e partículas suspensas na água criam a sensação de profundidade e deslocamento da realidade. A composição explora o contraste entre estruturas rígidas da cidade e o movimento orgânico do oceano.
+
+O resultado visual transmite uma atmosfera onírica, como se o ambiente urbano tivesse sido transformado em um aquário gigante.
+
+Process
+
+O projeto começou com a construção da base visual utilizando a fotografia da avenida como cenário principal.
+
+Nessa etapa inicial foram inseridos e posicionados elementos marinhos para definir a narrativa da cena, incluindo baleias e peixes espalhados pelo ambiente urbano.
+
+Após definir a estrutura da composição, a imagem passou por um processo de refinamento visual para criar a sensação real de ambiente submerso, integrando luz difusa, partículas e profundidade atmosférica.
+
+Também foram realizados ajustes de cor e contraste para aproximar a estética da composição de uma cena cinematográfica.
+
+Result
+
+Na versão final, a cidade ganha uma atmosfera subaquática convincente, com iluminação azulada e partículas suspensas que simulam a presença da água.
+
+As baleias parecem flutuar entre os prédios enquanto pequenos peixes atravessam a cena, criando escala e movimento.
+
+A integração dos elementos transforma o ambiente urbano em um cenário surreal e contemplativo, aproximando a composição de um frame cinematográfico de fantasia ou ficção científica.
+
+Técnicas Utilizadas
+
+Recorte avançado e mascaramento de elementos
+
+Manipulação fotográfica surreal
+
+Composição digital multicamadas
+
+Integração de fauna marinha na cena urbana
+
+Simulação de ambiente subaquático
+
+Partículas e atmosfera volumétrica
+
+Color grading cinematográfico
+
+Controle de profundidade e foco visual
+
+Ferramenta:
+Photoshop
